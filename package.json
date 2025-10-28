@@ -1,0 +1,30 @@
+{
+  "devDependencies": {
+    "@types/node": "^24.9.1",
+    "nodemon": "^3.1.10",
+    "tsx": "^4.20.6"
+  },
+  "name": "tip-it-cli",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "dependencies": {
+    "undici-types": "^7.16.0"
+  },
+  "scripts": {
+    "dev": "nodemon",
+    "start": "tsx ./src/app.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dmitrijLo/TipIt.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/dmitrijLo/TipIt/issues"
+  },
+  "homepage": "https://github.com/dmitrijLo/TipIt#readme"
+}
